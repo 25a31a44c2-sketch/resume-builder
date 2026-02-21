@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Helpline · ResumeBuilder</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>📄 Resume<span>Builder</span></header>
+    <nav>
+        <a href="home.php" class="nav-link">Home</a>
+        <a href="templates.html" class="nav-link">Templates</a>
+        <a href="aboutus.html" class="nav-link">About Us</a>
+        <a href="builder.html" class="nav-link">Resume Builder</a>
+        <a href="helpline.html" class="nav-link active">Helpline</a>
+        <a href="login.html" class="nav-link">Log in</a>
+        <a href="signup.html" class="nav-link">Sign up</a>
+    </nav>
+
+    <main>
+        <section class="card">
+            <h2>Helpline</h2>
+            <p>Have questions or need help with your resume? Reach out – we reply within 24h.</p>
+            
+            <div class="contact-details">
+                <div>📞 <strong>+1 (800) 555-0199</strong> (Mon–Fri, 9am–6pm EST)</div>
+                <div>✉️ <strong>support@resumebuilder.demo</strong></div>
+                <div>💬 <strong>live chat</strong> (coming soon – leave a message below)</div>
+            </div>
+
+            <div class="message-form">
+                <label for="helpMsg">Send us a quick message:</label>
+                <textarea id="helpMsg" rows="3" placeholder="I need help with..."></textarea>
+                <button class="primary" onclick="alert('📨 Message sent (demo). We’ll get back to you soon.')">Send message</button>
+            </div>
+
+            <div class="faq">
+                <h3>Frequently asked questions</h3>
+                <details>
+                    <summary>Is my data saved on your servers?</summary>
+                    <p>No – everything stays in your browser. We don’t store or even see your resume data.</p>
+                </details>
+                <details>
+                    <summary>Can I download my resume as PDF?</summary>
+                    <p>Absolutely. In the Resume Builder, after previewing you’ll have a download button (we’ll add it soon).</p>
+                </details>
+                <details>
+                    <summary>Do I need to create an account?</summary>
+                    <p>No account needed. It’s completely free and private.</p>
+                </details>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        © 2025 ResumeBuilder — demo project. All rights reserved.
+    </footer>
+</body>
+</html>

@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sign up · ResumeBuilder</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>📄 Resume<span>Builder</span></header>
+    <nav>
+        <a href="home.php" class="nav-link">Home</a>
+        <a href="templates.html" class="nav-link">Templates</a>
+        <a href="aboutus.html" class="nav-link">About Us</a>
+        <a href="builder.html" class="nav-link">Resume Builder</a>
+        <a href="helpline.html" class="nav-link">Helpline</a>
+        <a href="login.html" class="nav-link">Log in</a>
+        <a href="signup.html" class="nav-link active">Sign up</a>
+    </nav>
+
+    <main>
+        <section class="card" style="max-width: 500px; margin: 0 auto;">
+            <h2>Create an account</h2>
+            <form id="signupForm" onsubmit="event.preventDefault(); alert('Demo: account created (no real backend).');">
+                <div class="form-group">
+                    <label for="name">Full name</label>
+                    <input type="text" id="name" name="name" placeholder="Jamie Lee" required>
+                </div>
+                <div class="form-group">
+                    <label for="email">Email address</label>
+                    <input type="email" id="email" name="email" placeholder="you@example.com" required>
+                </div>
+                <div class="form-group">
+                    <label for="password">Password</label>
+                    <input type="password" id="password" name="password" placeholder="••••••••" required>
+                </div>
+                <div class="form-group">
+                    <label for="confirm">Confirm password</label>
+                    <input type="password" id="confirm" name="confirm" placeholder="••••••••" required>
+                </div>
+                <button type="submit" class="primary" style="width: 100%;">Sign up</button>
+            </form>
+            <p style="text-align: center; margin-top: 1.5rem;">
+                Already have an account? <a href="login.html">Log in</a>
+            </p>
+        </section>
+    </main>
+
+    <footer>
+        © 2025 ResumeBuilder — demo project. All rights reserved.
+    </footer>
+</body>
+</html>
